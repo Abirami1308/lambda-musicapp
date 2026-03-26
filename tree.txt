@@ -1,0 +1,48 @@
+Folder PATH listing for volume Windows
+Volume serial number is 0A88-A452
+C:\PROJECTS\LAMBDA\LIB
+|   main.dart
+|   
++---core
+|       palette_service.dart
+|       
++---data
+|   +---datasources
+|   |       audio_engine_service.dart
+|   |       hive_service.dart
+|   |       music_scanner_service.dart
+|   |       
+|   +---models
+|   |       song_model.dart
+|   |       
+|   \---repositories
+|           audio_repository_impl.dart
+|           local_storage_repository_impl.dart
+|           
++---domain
+|   +---entities
+|   |       song_entity.dart
+|   |       
+|   +---local_usecases
+|   |       get_local_songs_use_case.dart
+|   |       play_song_use_case.dart
+|   |       
+|   \---repository_interfaces
+|           i_audio_repository.dart
+|           i_local_storage_repository.dart
+|           
+\---presentation
+    +---controllers
+    |       audio_providers.dart
+    |       queue_notifier.dart
+    |       
+    +---screens
+    |       home_screen.dart
+    |       library_screen.dart
+    |       now_playing_screen.dart
+    |       search_screen.dart
+    |       
+    \---widgets
+            mini_player.dart
+            visualizer_widget.dart
+            

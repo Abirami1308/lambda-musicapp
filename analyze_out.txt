@@ -1,0 +1,7 @@
+Analyzing lambda...                                             
+
+warning - The declaration '_buildQuickAction' isn't referenced - lib\presentation\screens\library_screen.dart:187:10 - unused_element
+   info - Missing type annotation - lib\presentation\screens\now_playing_screen.dart:193:25 - strict_top_level_inference
+   info - Missing type annotation - lib\presentation\screens\now_playing_screen.dart:230:28 - strict_top_level_inference
+   info - Missing type annotation - lib\presentation\screens\now_playing_screen.dart:230:39 - strict_top_level_inference
+

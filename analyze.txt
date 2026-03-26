@@ -1,0 +1,13 @@
+Analyzing lambda...                                             
+
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\data\datasources\audio_engine_service.dart:98:18 - undefined_getter
+warning - Unused import: 'dart:math' - lib\presentation\controllers\queue_notifier.dart:1:8 - unused_import
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\presentation\screens\home_screen.dart:126:32 - undefined_getter
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\presentation\screens\now_playing_screen.dart:49:64 - undefined_getter
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\presentation\screens\now_playing_screen.dart:132:41 - undefined_getter
+  error - The name 'RepeatMode' is defined in the libraries 'package:flutter/src/widgets/repeating_animation_builder.dart (via package:flutter/material.dart)' and 'package:lambda/presentation/controllers/queue_notifier.dart' - lib\presentation\screens\now_playing_screen.dart:242:52 - ambiguous_import
+  error - The name 'RepeatMode' is defined in the libraries 'package:flutter/src/widgets/repeating_animation_builder.dart (via package:flutter/material.dart)' and 'package:lambda/presentation/controllers/queue_notifier.dart' - lib\presentation\screens\now_playing_screen.dart:243:59 - ambiguous_import
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\presentation\screens\search_screen.dart:82:32 - undefined_getter
+  error - Undefined name 'ImageFilter' - lib\presentation\widgets\mini_player.dart:23:19 - undefined_identifier
+  error - The getter 'id' isn't defined for the type 'SongEntity' - lib\presentation\widgets\mini_player.dart:44:39 - undefined_getter
+

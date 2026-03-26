@@ -1,0 +1,8 @@
+Analyzing lambda...                                             
+
+  error - Undefined class 'SongEntity' - lib\presentation\screens\now_playing_screen.dart:156:41 - undefined_class
+  error - Undefined class 'SongEntity' - lib\presentation\screens\now_playing_screen.dart:193:25 - undefined_class
+  error - Undefined class 'IAudioRepository' - lib\presentation\screens\now_playing_screen.dart:230:28 - undefined_class
+  error - Undefined class 'SongEntity' - lib\presentation\screens\now_playing_screen.dart:230:56 - undefined_class
+  error - Undefined class 'IAudioRepository' - lib\presentation\screens\now_playing_screen.dart:253:41 - undefined_class
+

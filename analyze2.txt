@@ -1,0 +1,8 @@
+Analyzing lambda...                                             
+
+  error - The argument type 'String' can't be assigned to the parameter type 'int'.  - lib\presentation\screens\home_screen.dart:126:27 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'int'.  - lib\presentation\screens\now_playing_screen.dart:49:52 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'int'.  - lib\presentation\screens\now_playing_screen.dart:132:29 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'int'.  - lib\presentation\screens\search_screen.dart:82:27 - argument_type_not_assignable
+  error - The argument type 'String' can't be assigned to the parameter type 'int'.  - lib\presentation\widgets\mini_player.dart:45:27 - argument_type_not_assignable
+

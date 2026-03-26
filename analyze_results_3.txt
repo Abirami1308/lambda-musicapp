@@ -1,0 +1,37 @@
+Analyzing lambda...                                             
+
+  error - Undefined class 'OnAudioQuery' - lib\data\datasources\music_scanner_service.dart:6:9 - undefined_class
+  error - The method 'OnAudioQuery' isn't defined for the type 'MusicScannerService' - lib\data\datasources\music_scanner_service.dart:6:36 - undefined_method
+  error - The name 'SongModel' isn't a type, so it can't be used as a type argument - lib\data\datasources\music_scanner_service.dart:13:15 - non_type_as_type_argument
+  error - The name 'SongModel' isn't a type, so it can't be used as a type argument - lib\data\datasources\music_scanner_service.dart:14:10 - non_type_as_type_argument
+  error - The method 'SongModel' isn't defined for the type 'MusicScannerService' - lib\data\datasources\music_scanner_service.dart:28:13 - undefined_method
+warning - Duplicate import - lib\presentation\screens\home_screen.dart:2:8 - duplicate_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home_screen.dart:28:37 - deprecated_member_use
+  error - The name 'SongModel' isn't a type, so it can't be used as a type argument - lib\presentation\screens\home_screen.dart:83:51 - non_type_as_type_argument
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home_screen.dart:141:58 - deprecated_member_use
+warning - Unused import: 'package:lambda/presentation/controllers/audio_providers.dart' - lib\presentation\screens\library_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\library_screen.dart:98:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\library_screen.dart:109:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\library_screen.dart:132:56 - deprecated_member_use
+warning - Unused import: 'package:just_audio/just_audio.dart' - lib\presentation\screens\now_playing_screen.dart:8:8 - unused_import
+warning - Unused import: 'package:audio_service/audio_service.dart' - lib\presentation\screens\now_playing_screen.dart:9:8 - unused_import
+  error - The property 'path' can't be unconditionally accessed because the receiver can be 'null' - lib\presentation\screens\now_playing_screen.dart:28:64 - unchecked_use_of_nullable_value
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\now_playing_screen.dart:44:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\now_playing_screen.dart:46:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\now_playing_screen.dart:102:49 - deprecated_member_use
+  error - The property 'title' can't be unconditionally accessed because the receiver can be 'null' - lib\presentation\screens\now_playing_screen.dart:126:39 - unchecked_use_of_nullable_value
+  error - The property 'artist' can't be unconditionally accessed because the receiver can be 'null' - lib\presentation\screens\now_playing_screen.dart:134:39 - unchecked_use_of_nullable_value
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\now_playing_screen.dart:136:49 - deprecated_member_use
+  error - The property 'duration' can't be unconditionally accessed because the receiver can be 'null' - lib\presentation\screens\now_playing_screen.dart:152:67 - unchecked_use_of_nullable_value
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\search_screen.dart:35:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\search_screen.dart:57:80 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\search_screen.dart:61:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\search_screen.dart:90:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\mini_player.dart:26:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\mini_player.dart:27:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\mini_player.dart:54:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\mini_player.dart:64:47 - deprecated_member_use
+warning - The value of the field '_heights' isn't used - lib\presentation\widgets\visualizer_widget.dart:16:22 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\visualizer_widget.dart:64:29 - deprecated_member_use
+
+33 issues found. (ran in 9.9s)
